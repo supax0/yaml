@@ -1,0 +1,14 @@
+[package]
+name = "yaml"
+version = "0.1.2"
+description = "YAML parsing"
+license = "MIT"
+repository = "https://github.com/supax0/yaml"
+
+[package.names]
+ar = "يامل"
+
+[dependencies]
+
+[lib]
+path = "src/yaml.sn"
